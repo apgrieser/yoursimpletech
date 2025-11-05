@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andrea’s Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Andrea’s Blog</h1>
+    <button id="newPostBtn">New Post</button>
+  </header>
+
+  <main id="postContainer"></main>
+
+  <section id="postFormSection" class="hidden">
+    <h2 id="formTitle">New Post</h2>
+    <form id="postForm">
+      <input type="hidden" id="postId">
+      <label>Title: <input type="text" id="postTitle" required></label><br>
+      <label>Date: <input type="date" id="postDate" required></label><br>
+      <label>Image URL: <input type="text" id="postImage" placeholder="images/example.jpg"></label><br>
+      <label>Content:</label><br>
+      <textarea id="postContent" rows="6" required></textarea><br>
+      <button type="submit">Save Post</button>
+      <button type="button" id="cancelBtn">Cancel</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

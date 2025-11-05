@@ -1,0 +1,17 @@
+
+[
+  {
+    "id": 1,
+    "title": "Welcome to My Blog",
+    "date": "2025-11-04",
+    "content": "<p>This is my very first blog post. I can use <strong>HTML</strong> formatting here!</p>",
+    "image": "images/example1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "A Day at the Park",
+    "date": "2025-11-02",
+    "content": "<p>It was a beautiful day to take photos. Here's one of my favorites.</p>",
+    "image": "images/example2.jpg"
+  }
+]
